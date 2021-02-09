@@ -10,6 +10,8 @@
 - 4x M3 hex nuts (To secure the door)
 - 4x M3 washer (To secure the door)
 
+## # Info:
+
 The print parts are intended for PLA (ABS shrink not accounted for), and a total panel thickness of 6mm. This includes the foam gasket.
 So different configurations are possible e.g. 4mm door panel + 2mm foam, or 3mm door panel + 3mm foam.
 I intentionally undersized it by 0.3mm to compress the foam and ensure airtightness.
