@@ -1,4 +1,4 @@
-## # v2.4 300mm BOM:
+## v2.4 300mm BOM:
 - 4mm rods (2 x 41mm)
 - 6mm rods (4 x 448mm) 
 - 4x LM6UU linear bearing (6mm ID, 12mm OD, 19mm length) 
@@ -10,7 +10,7 @@
 - 4x M3 hex nuts (To secure the door)
 - 4x M3 washer (To secure the door)
 
-## # Info:
+## Info:
 
 The print parts are intended for PLA (ABS shrink not accounted for), and a total panel thickness of 6mm. This includes the foam gasket.
 So different configurations are possible e.g. 4mm door panel + 2mm foam, or 3mm door panel + 3mm foam.
