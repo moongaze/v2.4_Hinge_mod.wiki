@@ -28,5 +28,7 @@ I have not tried double doors with 2 rods on each side.
 I suspect this would work somewhat better but still have some weight problem. 
 This might be solved by using a longer, or multiple LM6UU bearings as there would be plenty of room to slide them back.
 
-Please let me know if you tried any variation of my mod. I'd love to see what you come up with!
+Please let me know on the Voron discord if you tried any variation of my mod. I'd love to see what you come up with!
+
+_mOOngaze#5007_
 
