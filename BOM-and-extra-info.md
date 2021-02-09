@@ -1,6 +1,3 @@
-### # Sliding Door Hinge 
-### by mOOngaze#5007
-
 ## # v2.4 300mm BOM:
 - 4mm rods (2 x 41mm)
 - 6mm rods (4 x 448mm) 
